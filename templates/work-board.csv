@@ -1,0 +1,2 @@
+id,task,result,owner,status,acceptance_check,sources,source_checked,output_link,blocker,next_decision,updated
+L-001,Prepare launch plan for {{OFFER}},"Launch plan doc: audience, offer summary, 3 channel drafts, timeline",Operator,ready,templates/05-task-with-acceptance-check.md#product-launch,{{brief link}},,,,,
