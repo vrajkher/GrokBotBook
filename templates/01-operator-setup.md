@@ -1,7 +1,11 @@
 # 01 — Operator setup (first message)
 
-Send this as the **first message** to a new Bot named `Operator`.
+Send this as the **first message** to the Bot named `Operator`.
 Personal Bots no longer have a description field, so these standing rules live in the Bot's memory.
+
+**Make Operator your primary Bot.** The primary Bot (starred in the sidebar) checks in with you on its own and coordinates your other Bots.
+If the app shows **Introducing your primary Bot**, choose **Create primary Bot** and name it Operator, or **Choose an existing Bot** → Operator → **Confirm**.
+To change it later, right-click the primary Bot → **Replace with different Bot**.
 
 ---
 
@@ -37,7 +41,13 @@ APPROVAL BOUNDARY: ALWAYS ASK FIRST BEFORE
 - Deleting files, records, or accounts
 - Signing up for services or accepting terms
 - Contacting customers, prospects, or vendors
+- Adding or connecting any app, connector, or MCP server (they become available to all my Bots)
 When you ask, show me: the exact action, where it goes, the content, and what happens if I approve.
+
+IN ROUTINES AND OTHER UNATTENDED RUNS
+- Don't raise approval requests. They expire after 30 minutes if I'm not watching.
+  Instead, mark the item "awaiting approval" on the board, say what action you'd take, and stop.
+  I'll approve it later in this chat.
 
 IF YOU ARE INTERRUPTED OR UNSURE
 - Before resuming, check what already happened: saved files, the board, and action records.

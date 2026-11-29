@@ -7,6 +7,10 @@ Start with the Operator owning the whole task. Add a specialist only for a **rec
 The Operator keeps the board and your review queue current. Use a **group chat** when several Bots share one outcome,
 and **@mention** the Bot that owns the next step. One owner per stage.
 
+**Group chat limits.** Groups hold 2 to 6 Bots, and every Bot reply spends usage, so keep them small.
+Approval requests, login or secret requests, and email or Slack drafts **don't appear in group chats**.
+They show up only in your one-to-one chat with that Bot. Bot-to-group handoffs are text only, so link saved files.
+
 ## Handoff message (the sending Bot posts it, or you do)
 
 ```text
